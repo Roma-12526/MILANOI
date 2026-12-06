@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book donation form</title>
+</head>
+
+<body>
+    <h1>Book donation form</h1>
+    <p>Fill in the form below to book your donation:</p>
+
+    <hr>
+    <form>
+        <fieldset>
+            <legend>Personal details</legend>
+            <label>Your name</label>
+            <input type="text" id="Name" placeholder="Enter your full name">
+            <br><br>
+            <label>donor id</label>
+            <input type="password" id="pid" placeholder="Your secret id">
+            <br><br>
+            <label>Date of birth</label>
+            <input type="date" id="dob">
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Your donation</legend>
+            <select id="booktype">
+                <option value="">select book type</option>
+                <option value="Fiction">Fiction</option>
+                <option value="Non-Fiction">Non-Fiction</option>
+                <option value="Children">Children</option>
+                <option value="Young Adult">Young Adult</option>
+
+            </select>
+
+            <label>Any note for the school library</label>
+            <textarea id="notes" rows="4" cols="35" placeholder="Enter any additional information"></textarea>
+
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Preferd donation day</legend>
+            <input type="checkbox" value="Monday">Monday<br>
+            <input type="checkbox" value="Tuesday">Tuesday<br>
+            <input type="checkbox" value="Wednesday">Wednesday<br>
+            <input type="checkbox" value="Thursday">Thursday<br>
+            <input type="checkbox" value="Friday">Friday<br>
+
+        </fieldset>
+
+        <br><br>
+
+        <input type="submit" value="Book donation">
+    </form>
+</body>
+
+</html>
